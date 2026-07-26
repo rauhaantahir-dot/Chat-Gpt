@@ -1,0 +1,8 @@
+{
+  "schema_version": "99.9.9",
+  "host": {
+    "platform": "windows",
+    "companion_installed": true
+  },
+  "unknown_field_should_reject": true
+}

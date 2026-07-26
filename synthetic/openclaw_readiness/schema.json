@@ -1,0 +1,104 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "host",
+    "gateway",
+    "node_mode",
+    "channels",
+    "plugins",
+    "permissions",
+    "diagnostics",
+    "host_tools"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": ["1.0.0"]
+    },
+    "host": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["platform", "companion_installed", "companion_version", "cli_on_path", "wsl_installed", "managed_startup"],
+      "properties": {
+        "platform": { "type": "string" },
+        "companion_installed": { "type": "boolean" },
+        "companion_version": { "type": "string" },
+        "cli_on_path": { "type": "boolean" },
+        "wsl_installed": { "type": "boolean" },
+        "managed_startup": { "type": "boolean" }
+      }
+    },
+    "gateway": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["listener_host", "listener_port", "listener_present", "auth_enabled", "bind_scope"],
+      "properties": {
+        "listener_host": { "type": "string" },
+        "listener_port": { "type": "integer" },
+        "listener_present": { "type": "boolean" },
+        "auth_enabled": { "type": "boolean" },
+        "bind_scope": { "type": "string" }
+      }
+    },
+    "node_mode": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "active"],
+      "properties": {
+        "mode": { "type": "string" },
+        "active": { "type": "boolean" }
+      }
+    },
+    "channels": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["open_dm_policy", "open_group_policy"],
+      "properties": {
+        "open_dm_policy": { "type": "boolean" },
+        "open_group_policy": { "type": "boolean" }
+      }
+    },
+    "plugins": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowlist_enforced", "active_plugins"],
+      "properties": {
+        "allowlist_enforced": { "type": "boolean" },
+        "active_plugins": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["config_world_readable", "credentials_world_readable", "acl_untrusted_write"],
+      "properties": {
+        "config_world_readable": { "type": "boolean" },
+        "credentials_world_readable": { "type": "boolean" },
+        "acl_untrusted_write": { "type": "boolean" }
+      }
+    },
+    "diagnostics": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["enabled", "log_level"],
+      "properties": {
+        "enabled": { "type": "boolean" },
+        "log_level": { "type": "string" }
+      }
+    },
+    "host_tools": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sandboxed"],
+      "properties": {
+        "sandboxed": { "type": "boolean" }
+      }
+    }
+  }
+}

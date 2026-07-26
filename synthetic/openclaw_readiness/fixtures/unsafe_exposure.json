@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "host": {
+    "platform": "windows",
+    "companion_installed": true,
+    "companion_version": "1.2.0",
+    "cli_on_path": true,
+    "wsl_installed": true,
+    "managed_startup": true
+  },
+  "gateway": {
+    "listener_host": "0.0.0.0",
+    "listener_port": 18789,
+    "listener_present": true,
+    "auth_enabled": false,
+    "bind_scope": "public"
+  },
+  "node_mode": {
+    "mode": "standard",
+    "active": true
+  },
+  "channels": {
+    "open_dm_policy": true,
+    "open_group_policy": true
+  },
+  "plugins": {
+    "allowlist_enforced": false,
+    "active_plugins": ["core_plugin", "unsafe_plugin"]
+  },
+  "permissions": {
+    "config_world_readable": true,
+    "credentials_world_readable": true,
+    "acl_untrusted_write": true
+  },
+  "diagnostics": {
+    "enabled": true,
+    "log_level": "debug"
+  },
+  "host_tools": {
+    "sandboxed": false
+  }
+}
