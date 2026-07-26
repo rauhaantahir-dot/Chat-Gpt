@@ -1,0 +1,75 @@
+{
+  "results": [
+    {
+      "expected_exit_code": 2,
+      "fixture": "companion_only.json",
+      "hashes": {
+        "input": "b1fcd6e734f2173d4fa55ce63f5794faf2de8dcc18f91365bf5fa22e4e118705",
+        "report_json": "54effdf7a931cfffe72b371cfd28e919eb5fa81fd0dd6b1cff07afb5d03eb58f",
+        "report_md": "d91438c2ad956115f9ddf02febd57192d7e28be38e61ab0586de6d377ec746c3"
+      },
+      "observed_exit_code": 2,
+      "observed_rule_ids": [
+        "R01_MISSING_CLI",
+        "R02_MISSING_WSL",
+        "R03_LISTENER_MISSING",
+        "R05_MISSING_MANAGED_STARTUP",
+        "R06_UNSAFE_EXPOSURE"
+      ]
+    },
+    {
+      "expected_exit_code": 0,
+      "fixture": "good_local.json",
+      "hashes": {
+        "input": "5a077764bc98f352dd9e5aef14a69a9c8ff901a95983f9d27ef8ebca88f8b083",
+        "report_json": "74cbe5b7fc25a785f27cc4f198595ce664b1070b6b1f48ecf1ad8d53b1d32e57",
+        "report_md": "944716d1680a39f8c799c2e51315e67f6a2417d6795443755660f47080003e93"
+      },
+      "observed_exit_code": 0,
+      "observed_rule_ids": []
+    },
+    {
+      "expected_exit_code": 3,
+      "fixture": "malformed_input.json",
+      "hashes": {
+        "input": "94b73f68786d27e251eb3e923f545b55bfff8020dc7ff37c023f996d13c23e81",
+        "report_json": null,
+        "report_md": null
+      },
+      "observed_exit_code": 3,
+      "observed_rule_ids": []
+    },
+    {
+      "expected_exit_code": 0,
+      "fixture": "secret_redaction.json",
+      "hashes": {
+        "input": "f421180af01dcaac95fcbcc8f916f62a481ae0b9977f90837aee2eacc78dc4fe",
+        "report_json": "74cbe5b7fc25a785f27cc4f198595ce664b1070b6b1f48ecf1ad8d53b1d32e57",
+        "report_md": "944716d1680a39f8c799c2e51315e67f6a2417d6795443755660f47080003e93"
+      },
+      "observed_exit_code": 0,
+      "observed_rule_ids": []
+    },
+    {
+      "expected_exit_code": 2,
+      "fixture": "unsafe_exposure.json",
+      "hashes": {
+        "input": "b9de11258f882d03b2dde4383f858d2f454c6bfa178c0e2159548f05c442832f",
+        "report_json": "c3f4fc8315e8a900f4784bb2ffa333eb2364a12f44289b305807a5655e85785d",
+        "report_md": "1f8903080212c0b8f006fc963d24817c119932312e6b1d796595115f6baa3084"
+      },
+      "observed_exit_code": 2,
+      "observed_rule_ids": [
+        "R04_LISTENER_BAD_BIND",
+        "R06_UNSAFE_EXPOSURE",
+        "R07_OPEN_DM_POLICY",
+        "R08_OPEN_GROUP_POLICY",
+        "R09_HOST_TOOLS_UNSANDBOXED",
+        "R10_MISSING_PLUGIN_ALLOWLIST",
+        "R11_RISKY_PERMISSIONS"
+      ]
+    }
+  ],
+  "rule_version": "1.0.0",
+  "schema_version": "1.0.0"
+}
